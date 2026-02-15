@@ -1,7 +1,7 @@
 import cv2
 import os
 
-name = "45_jhanak"   
+name = "your_name"   
 path = f"dataset/{name}"
 os.makedirs(path, exist_ok=True)
 
@@ -28,3 +28,4 @@ while True:
 cam.release()
 cv2.destroyAllWindows()
 print("Face data collected")
+
