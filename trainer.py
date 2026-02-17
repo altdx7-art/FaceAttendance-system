@@ -24,4 +24,5 @@ recognizer.train(faces, np.array(labels))
 recognizer.save("trainer.yml")
 np.save("labels.npy", label_map)
 
-print("Training complete")
+print("Training complete <3")
+
